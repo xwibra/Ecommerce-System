@@ -1,0 +1,7 @@
+reviewId,productId,customerId,rating,comment
+1,1,1,5,Excellent laptop
+2,2,1,4,Good mouse
+3,3,2,5,Great keyboard
+4,4,2,4,Nice headset
+5,5,3,5,Clear monitor
+6,2,3,5,Very useful mouse

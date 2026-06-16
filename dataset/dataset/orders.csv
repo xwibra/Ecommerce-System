@@ -1,0 +1,4 @@
+orderId,customerId,products,total_price,order_date,status
+1,1,"1;2",3580.0,2026-06-01,delivered
+2,2,"3;4",400.0,2026-06-05,pending
+3,3,"2;5",980.0,2026-06-10,shipped
